@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 5,
   "game": "BubbaGame",
   "currency": "gold",
   "priceType": "npc_sell",
