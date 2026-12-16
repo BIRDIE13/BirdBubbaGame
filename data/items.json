@@ -425,7 +425,7 @@
     {"id":3068,"name":"crystal wand","price":4500,"sellTo":"Rashid"},
     {"id":3069,"name":"wand of might","price":15000,"sellTo":"Rashid","evidence":{"status":"user-reported","date":"2026-11-17","source":"User supplied BubbaGame ID/name/price/buyer correction; not independently client-tested."}},
     {"id":3070,"name":"moonlight rod","price":200,"sellTo":"Green djinn"},
-    {"id":3071,"name":"wand of inferno","price":3000,"sellTo":"Blue djinn"},
+    {"id":3071,"name":"ritual wand","price":5500,"sellTo":"Rashid"},
     {"id":3072,"name":"green spell wand","price":5000,"sellTo":"Rashid","evidence":{"status":"user-reported","date":"2026-11-17","source":"User supplied BubbaGame ID/name/price/buyer correction; not independently client-tested."}},
     {"id":3073,"name":"yellow spell wand","price":5000,"sellTo":"Rashid","evidence":{"status":"user-reported","date":"2026-11-17","source":"User supplied BubbaGame ID/name/price/buyer correction; not independently client-tested."}},
     {"id":3074,"name":"wand of vortex","price":100,"sellTo":"Blue djinn"},
