@@ -1101,6 +1101,7 @@
     {"id":5957,"name":"lottery ticket","price":0,"sellTo":""},
     {"id":5958,"name":"winning lottery ticket","price":0,"sellTo":""},
     {"id":6034,"name":"steel gauntlets","price":0,"sellTo":""},
+    {"id":6036,"name":"demon claw","price":0,"sellTo":""},
     {"id":6037,"name":"christmas egg","price":0,"sellTo":""},
     {"id":6049,"name":"golden egg","price":0,"sellTo":""},
     {"id":6060,"name":"void herb pack","price":0,"sellTo":""},
