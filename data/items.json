@@ -1,6 +1,6 @@
 {
   "schemaVersion": 4,
-  "dataVersion": 7,
+  "dataVersion": 8,
   "game": "BubbaGame",
   "currency": "gold",
   "priceType": "npc_sell",
@@ -1101,7 +1101,7 @@
     {"id":5957,"name":"lottery ticket","price":0,"sellTo":""},
     {"id":5958,"name":"winning lottery ticket","price":0,"sellTo":""},
     {"id":6034,"name":"steel gauntlets","price":0,"sellTo":""},
-    {"id":6036,"name":"demon claws","price":15000,"sellTo":"Rashid"},
+    {"id":6036,"name":"demon claws","price":15000,"sellTo":"Efreet"},
     {"id":6037,"name":"christmas egg","price":0,"sellTo":""},
     {"id":6049,"name":"golden egg","price":0,"sellTo":""},
     {"id":6060,"name":"void herb pack","price":0,"sellTo":""},
